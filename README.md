@@ -1,0 +1,1 @@
+# alcovia-sde-intern-take-home
